@@ -1,6 +1,6 @@
 # Beyond Event Counts — independent research implementation
 
-This source-only repository accompanies the manuscript *Beyond Event Counts*. It contains the exact independently implemented Python sources used for the five-seed C1–C3 and C4 GPU runs and the verified standalone CPU analysis. This is a fresh Git history, separate from the original collaborative Georgia Tech coursework. No original coursework source, credentials or raw log data are included. This revision adds the original independently implemented CPU audit and synthetic-study scripts, aggregate verification reports and a new post-hoc diagnostic. The separately retained run artifacts are being prepared for a cleared archival release.
+This source-only repository accompanies the manuscript *Beyond Event Counts*. It contains the exact independently implemented Python sources used for the five-seed C1–C3 and C4 GPU runs and the verified standalone CPU analysis. 
 
 ## Data and preprocessing
 
