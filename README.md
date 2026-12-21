@@ -84,6 +84,3 @@ The additional analysis uses verified saved test-score rankings and includes tie
 
 Primary C1 minus C4: mean F1 difference -0.0001223424; 90% paired seed t interval [-0.0054706443, 0.0052259595]; 95% interval [-0.0070877898, 0.0068431050]. Equivalence at the primary +/-0.005 margin is **not established**; at +/-0.01 it is established in sensitivity analysis. Maximum observed C4 permutation score difference: 1.7881393432617188e-7. These outcomes are specific to the retained split and protocol, not evidence of general equivalence across datasets or architectures.
 
-## Attribution and provenance
-
-The earlier Georgia Tech collaborative coursework is credited to Umar Rafi, Daniel Bird, Sean McGee and Ahmed Khamis. This separately implemented reference pipeline was written for the research methodology with ChatGPT assistance; it does not import or redistribute the original coursework implementation. Prior code was inspected in earlier research work, so this is not a legally certified clean-room implementation. The independent source code and associated documentation are provided under the MIT License. This license does not purport to license the upstream HDFS dataset, original collaborative coursework, or separately distributed data and model artifacts.
