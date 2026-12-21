@@ -1,0 +1,18 @@
+# Do not commit local data, run artifacts, or credentials.
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.csv
+*.log
+*.zip
+data/
+results/
+sequences/
+splits.json

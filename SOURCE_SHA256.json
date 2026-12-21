@@ -1,0 +1,23 @@
+{
+  "analyze.py": "68efb7404303f087925fa6123fff512098cfbb2967e13eee8118332bc83d9887",
+  "provenance/analysis_notebook_cell.py": "632925cfd03b7dfcf82019e92239579b4b23229c6f10cd068093d7f7450b5898",
+  "hdfs_order_c4_gpu/independent_hdfs/__init__.py": "521841e84374f35e36add392604b740dc50cb5de006cfc6b2d8236303b572b65",
+  "hdfs_order_c4_gpu/independent_hdfs/ablation.py": "37d0906fa61d5d64292fff5d2e464d2037bf73b3d2f5c48670654b258745416d",
+  "hdfs_order_c4_gpu/independent_hdfs/colab_resumable.py": "723f8475af259857a3d321470fe2e99b53375ef3c498178f78fac898406f786b",
+  "hdfs_order_c4_gpu/independent_hdfs/counts.py": "ea684a261130068b6e9c0ab645c1ec817e2339edfce318f45caeddee657b5d57",
+  "hdfs_order_c4_gpu/independent_hdfs/data.py": "27d3dbe42e985f08ed0467b36a454b549a41b503b6144d763a774f304f4c6755",
+  "hdfs_order_c4_gpu/independent_hdfs/metrics.py": "866454a977dfa6a7083e3489366b22b2513b223c6c4fbebeed0213eedeeb78c4",
+  "hdfs_order_c4_gpu/independent_hdfs/models.py": "e18f2937f2e33aed86ad874d08565789028464fb28c755f75518529b6e77b0c1",
+  "hdfs_order_c4_gpu/independent_hdfs/permutation.py": "21ad1864ef848f77b5dc1bfae5d74d8862ce94842c0a7e5e6f2cbd574384c754",
+  "hdfs_order_c4_gpu/independent_hdfs/summarize.py": "97620b600fdcea5b82d5de4ba5e0cfefad393f4f89bf6b8d6ac7bbbc58adde2a",
+  "hdfs_order_gpu/independent_hdfs/__init__.py": "521841e84374f35e36add392604b740dc50cb5de006cfc6b2d8236303b572b65",
+  "hdfs_order_gpu/independent_hdfs/ablation.py": "37d0906fa61d5d64292fff5d2e464d2037bf73b3d2f5c48670654b258745416d",
+  "hdfs_order_gpu/independent_hdfs/colab_resumable.py": "be28ed6e325d02241edf827b2ddec6b8dd975ab84ce6f51b59d55c18c70af8b7",
+  "hdfs_order_gpu/independent_hdfs/counts.py": "ea684a261130068b6e9c0ab645c1ec817e2339edfce318f45caeddee657b5d57",
+  "hdfs_order_gpu/independent_hdfs/data.py": "27d3dbe42e985f08ed0467b36a454b549a41b503b6144d763a774f304f4c6755",
+  "hdfs_order_gpu/independent_hdfs/metrics.py": "866454a977dfa6a7083e3489366b22b2513b223c6c4fbebeed0213eedeeb78c4",
+  "hdfs_order_gpu/independent_hdfs/models.py": "9b35305ded386499cc375fa6ddf34b80957b350cd30cbf2e023616bdf0045325",
+  "hdfs_order_gpu/independent_hdfs/permutation.py": "21ad1864ef848f77b5dc1bfae5d74d8862ce94842c0a7e5e6f2cbd574384c754",
+  "hdfs_order_gpu/independent_hdfs/summarize.py": "97620b600fdcea5b82d5de4ba5e0cfefad393f4f89bf6b8d6ac7bbbc58adde2a",
+  "requirements-cpu.txt": "52676acae6017b272f14bdc053119475a91eb8472de6ff55bd132e1d843fd09d"
+}
