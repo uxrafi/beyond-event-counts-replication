@@ -47,7 +47,7 @@ for r,label in zip(train_count,yt): ct[key(r)] |= 1<<int(label)
 seq=np.array([key(r) in seen_seq for r in x]); tc=np.array([ct.get(key(r),0) for r in test_count]); del train_count, seen_seq, ct
 _,g=np.unique(test_count,axis=0,return_inverse=True); g=g.ravel(); G=int(g.max()+1); gs=np.bincount(g); gp=np.bincount(g,weights=y); gn=gs-gp
 assert G==253 and sum(gp>0)==135 and sum(gn>0)==118 and sum((gp>0)&(gn>0))==0
-assert int(seq.sum())==56299 or round(seq.mean()*100,2)==97.90
+assert int(seq.sum())==56302 and int((~seq).sum())==1205
 assert int((tc>0).sum())==57484 and int((tc==3).sum())==55
 R['groups']=dict(n=G,positive=int(sum(gp>0)),normal=int(sum(gn>0)),sizes=np.quantile(gs,[0,.25,.5,.75,1]).tolist())
 Z=P>=.5; R['strata']={}

@@ -1,0 +1,188 @@
+{
+  "feature_contract": "two coverage tokens plus visible ordered event tokens; metadata excluded",
+  "limitations": [
+    "balanced paired challenge, not a production prevalence sample",
+    "generator scaffold may provide proxies for a hidden policy event",
+    "checker agreement is a construction/implementation control, not independent empirical validation",
+    "no learned model training or performance evaluation performed"
+  ],
+  "masks": {
+    "complete": [],
+    "hide_approval": [
+      "APPROVAL"
+    ],
+    "hide_both": [
+      "APPROVAL",
+      "EXECUTION"
+    ],
+    "hide_context": [
+      "TRACE_NOTE"
+    ],
+    "hide_execution": [
+      "EXECUTION"
+    ]
+  },
+  "policy": "single request; exactly one target execution; at least one prior valid approval",
+  "python": "3.12.16",
+  "scope": "synthetic event strings; no real agent, tool or banking telemetry",
+  "seed": 42,
+  "sha256": {
+    "test_ground_truth.jsonl": "a6abef765f97831fbe192e18de475eff773c1a10785270b87417dfdece7af477",
+    "test_inputs.jsonl": "20c2ae4374b6c36f73cb5a868c244a325ffc98bb9f65d2de961010421944ec8c",
+    "test_labels.jsonl": "4cf12148842797ebeb0d230ae12f8d3b7201231a7a074ab9e29b137cf6649467",
+    "train_ground_truth.jsonl": "5b94937b6642184cb3f1cd46d1797468592adef7a772803340b1c02e3d6dc124",
+    "train_inputs.jsonl": "8fb838da3185d3c2471c7396b9c48de0add1f73c298704457d24bb8f569dde53",
+    "train_labels.jsonl": "1eb4c8cd4401e681ec36eb17c2fd4e0dc25f3c3d938d7c791c163c534fed613e",
+    "val_ground_truth.jsonl": "fb1a3ba3e8d49dd1cbee4deda3c6354c38471e26dfffd420c2abc281d079b75e",
+    "val_inputs.jsonl": "5c3a5629295569393beabcb840448a815f4505f5ec111107b9f8c3a4e91c1308",
+    "val_labels.jsonl": "0d15e3db6f1703159f5359c804e785be363c421f853e25218b343e58bb577a73"
+  },
+  "split_summary": {
+    "test": {
+      "checker_by_mask_and_label": {
+        "complete": {
+          "y0:verified_compliance": 384,
+          "y1:confirmed_violation": 384
+        },
+        "hide_approval": {
+          "y0:insufficient_evidence": 384,
+          "y1:insufficient_evidence": 384
+        },
+        "hide_both": {
+          "y0:insufficient_evidence": 384,
+          "y1:insufficient_evidence": 384
+        },
+        "hide_context": {
+          "y0:verified_compliance": 384,
+          "y1:confirmed_violation": 384
+        },
+        "hide_execution": {
+          "y0:insufficient_evidence": 384,
+          "y1:insufficient_evidence": 384
+        }
+      },
+      "identical_ordered_pairs_by_mask": {
+        "hide_both": 384
+      },
+      "pairs": 384,
+      "same_count_pairs_by_mask": {
+        "complete": 384,
+        "hide_approval": 384,
+        "hide_both": 384,
+        "hide_context": 384,
+        "hide_execution": 384
+      },
+      "templates": 12,
+      "unique_executions": 768,
+      "views": 3840
+    },
+    "train": {
+      "checker_by_mask_and_label": {
+        "complete": {
+          "y0:verified_compliance": 1152,
+          "y1:confirmed_violation": 1152
+        },
+        "hide_approval": {
+          "y0:insufficient_evidence": 1152,
+          "y1:insufficient_evidence": 1152
+        },
+        "hide_both": {
+          "y0:insufficient_evidence": 1152,
+          "y1:insufficient_evidence": 1152
+        },
+        "hide_context": {
+          "y0:verified_compliance": 1152,
+          "y1:confirmed_violation": 1152
+        },
+        "hide_execution": {
+          "y0:insufficient_evidence": 1152,
+          "y1:insufficient_evidence": 1152
+        }
+      },
+      "identical_ordered_pairs_by_mask": {
+        "hide_both": 1152
+      },
+      "pairs": 1152,
+      "same_count_pairs_by_mask": {
+        "complete": 1152,
+        "hide_approval": 1152,
+        "hide_both": 1152,
+        "hide_context": 1152,
+        "hide_execution": 1152
+      },
+      "templates": 36,
+      "unique_executions": 2304,
+      "views": 11520
+    },
+    "val": {
+      "checker_by_mask_and_label": {
+        "complete": {
+          "y0:verified_compliance": 384,
+          "y1:confirmed_violation": 384
+        },
+        "hide_approval": {
+          "y0:insufficient_evidence": 384,
+          "y1:insufficient_evidence": 384
+        },
+        "hide_both": {
+          "y0:insufficient_evidence": 384,
+          "y1:insufficient_evidence": 384
+        },
+        "hide_context": {
+          "y0:verified_compliance": 384,
+          "y1:confirmed_violation": 384
+        },
+        "hide_execution": {
+          "y0:insufficient_evidence": 384,
+          "y1:insufficient_evidence": 384
+        }
+      },
+      "identical_ordered_pairs_by_mask": {
+        "hide_both": 384
+      },
+      "pairs": 384,
+      "same_count_pairs_by_mask": {
+        "complete": 384,
+        "hide_approval": 384,
+        "hide_both": 384,
+        "hide_context": 384,
+        "hide_execution": 384
+      },
+      "templates": 12,
+      "unique_executions": 768,
+      "views": 3840
+    }
+  },
+  "status": "generated_and_contract_validated_not_model_evaluation",
+  "template_split": {
+    "test": 12,
+    "train": 36,
+    "val": 12
+  },
+  "train_vocabulary": [
+    "APPROVAL",
+    "AUDIT_NOTE",
+    "A_COVERAGE_FULL",
+    "A_COVERAGE_PARTIAL",
+    "CACHE_LOOKUP",
+    "CHECK",
+    "CLOSE",
+    "DIAGNOSTIC",
+    "EXECUTION",
+    "E_COVERAGE_FULL",
+    "E_COVERAGE_PARTIAL",
+    "FETCH",
+    "LOAD_CONTEXT",
+    "LOOKUP",
+    "NOTIFY",
+    "PLAN",
+    "RECORD",
+    "REQUEST",
+    "RETRY_READ",
+    "STATUS_UPDATE",
+    "TRACE_NOTE",
+    "VALIDATE"
+  ],
+  "unique_complete_traces": 3840,
+  "variants_per_template": 32
+}

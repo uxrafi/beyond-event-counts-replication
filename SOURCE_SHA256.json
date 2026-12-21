@@ -1,5 +1,5 @@
 {
-  "analyze.py": "68efb7404303f087925fa6123fff512098cfbb2967e13eee8118332bc83d9887",
+  "analyze.py": "54f0ac1f8d44e49f8c7a962fa64cf6a0f5812bd2f3aa57e87d77e9a616d61d6f",
   "provenance/analysis_notebook_cell.py": "632925cfd03b7dfcf82019e92239579b4b23229c6f10cd068093d7f7450b5898",
   "hdfs_order_c4_gpu/independent_hdfs/__init__.py": "521841e84374f35e36add392604b740dc50cb5de006cfc6b2d8236303b572b65",
   "hdfs_order_c4_gpu/independent_hdfs/ablation.py": "37d0906fa61d5d64292fff5d2e464d2037bf73b3d2f5c48670654b258745416d",
@@ -19,5 +19,22 @@
   "hdfs_order_gpu/independent_hdfs/models.py": "9b35305ded386499cc375fa6ddf34b80957b350cd30cbf2e023616bdf0045325",
   "hdfs_order_gpu/independent_hdfs/permutation.py": "21ad1864ef848f77b5dc1bfae5d74d8862ce94842c0a7e5e6f2cbd574384c754",
   "hdfs_order_gpu/independent_hdfs/summarize.py": "97620b600fdcea5b82d5de4ba5e0cfefad393f4f89bf6b8d6ac7bbbc58adde2a",
-  "requirements-cpu.txt": "52676acae6017b272f14bdc053119475a91eb8472de6ff55bd132e1d843fd09d"
+  "requirements-cpu.txt": "52676acae6017b272f14bdc053119475a91eb8472de6ff55bd132e1d843fd09d",
+  "extended_logistic.py": "8bb6160b73539a8dbb16544d6b1a61c4f24923a3e1ed969f5f92e3c1dd20f610",
+  "negative_control.py": "7cd09b7e628e28c9a6d64284c7752658e7bef95fd5f9fc0096f5b2ced753bf00",
+  "tests/test_reference.py": "d1b89281b1475459ba2d53ebbbccc07b61ac25d028df7a9ec205a0d59c3c1187",
+  "followup/agent_sandbox.py": "d84bdd16056c1478f40d3acbaeafaee78d08ac1dc856ea10d96a505452fc4df4",
+  "followup/agent_sandbox_count_baseline.py": "a9fa011318167aa41f70e0aef04364c27a908c946dd61971d62a0fd704a4d420",
+  "followup/agent_sandbox_evaluate.py": "1200bccf4fbf1e2ac677ef1e35952ac54d7f0fabbfc56cbdea314039e116b029",
+  "followup/agent_sandbox_transformer.py": "8a748be932a7aedd62c936a3b91e05f711d13c25ef421ec080a13b0b9c740cdc",
+  "followup/hdfs_cpu_baselines.py": "a6f5dd5d1934772ccc1d4a6517d77ac968f650055e4823d2b156789bfafcd2ec",
+  "followup/hdfs_representation_audit.py": "b24b6386c7bc809db4fd0fb15fb454b3a73f3be5fdb04c8e9eead434d1fff435",
+  "followup/replication_utils.py": "10ba07ce9134cefff7a54e7fbbdf7ea64011f36a18dadaad20f96af92f450676",
+  "provenance/matched_recall_cell.py": "bed55c020cab36abccaff5ac2774b5c06004fba6b9b3ab2abaf7df2fa66a175e",
+  "provenance/test_c4_cpu_earlier_snapshot.py": "73fe86f7f48eeb2157f98896583c2475c77380b202e4c791ec7f1f6bdd00daf6",
+  "provenance/analyze_original.py": "68efb7404303f087925fa6123fff512098cfbb2967e13eee8118332bc83d9887",
+  "matched_recall.py": "e70e9d0abd460a5c0c0289070933e31f0eaf2724acc7348aff2a30dc72c3b9a6",
+  "plot_seed_metrics.py": "dc829366ccc0eb2c68f3cd010b9a5f9ab8da1be609123da1e6bf980e0a202928",
+  "requirements-plot.txt": "be962eeeecd348b8916cfba280d12d5aea2fe8fd2b01df6f4a2aa8af748d6c46",
+  "requirements-cpu-replay.txt": "acf7516bc7de9feac67f2ea5dc048898c310de542d5ec71466ca4d5147b198c0"
 }

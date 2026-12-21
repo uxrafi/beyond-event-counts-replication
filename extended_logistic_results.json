@@ -1,0 +1,112 @@
+{
+  "note": "Post-hoc grid extension; only validation ROC-AUC chooses C; threshold 0.5; earlier lookup model unchanged.",
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0",
+  "python": "3.12.16",
+  "variants": {
+    "retained": {
+      "selected": {
+        "C": 1000.0,
+        "validation_roc_auc": 0.9998428049762176,
+        "iterations": 84
+      },
+      "grid": [
+        {
+          "C": 0.01,
+          "validation_roc_auc": 0.9991873931058944,
+          "iterations": 95
+        },
+        {
+          "C": 0.1,
+          "validation_roc_auc": 0.9992336356969741,
+          "iterations": 83
+        },
+        {
+          "C": 1.0,
+          "validation_roc_auc": 0.9995757904472573,
+          "iterations": 76
+        },
+        {
+          "C": 10.0,
+          "validation_roc_auc": 0.9996705521222828,
+          "iterations": 105
+        },
+        {
+          "C": 100.0,
+          "validation_roc_auc": 0.9996905299428596,
+          "iterations": 83
+        },
+        {
+          "C": 1000.0,
+          "validation_roc_auc": 0.9998428049762176,
+          "iterations": 84
+        }
+      ],
+      "test": {
+        "n": 57507,
+        "positive": 1684,
+        "tn": 55754,
+        "fp": 69,
+        "fn": 1,
+        "tp": 1683,
+        "precision": 0.9606164383561644,
+        "recall": 0.9994061757719715,
+        "f1": 0.9796274738067521,
+        "roc_auc": 0.9997830083744078,
+        "ap": 0.9917369031464078
+      }
+    },
+    "full": {
+      "selected": {
+        "C": 1000.0,
+        "validation_roc_auc": 0.9999357103521535,
+        "iterations": 130
+      },
+      "grid": [
+        {
+          "C": 0.01,
+          "validation_roc_auc": 0.9992366355614056,
+          "iterations": 129
+        },
+        {
+          "C": 0.1,
+          "validation_roc_auc": 0.99929050546737,
+          "iterations": 98
+        },
+        {
+          "C": 1.0,
+          "validation_roc_auc": 0.9996505955773404,
+          "iterations": 116
+        },
+        {
+          "C": 10.0,
+          "validation_roc_auc": 0.9999333221622071,
+          "iterations": 126
+        },
+        {
+          "C": 100.0,
+          "validation_roc_auc": 0.9999303967624953,
+          "iterations": 142
+        },
+        {
+          "C": 1000.0,
+          "validation_roc_auc": 0.9999357103521535,
+          "iterations": 130
+        }
+      ],
+      "test": {
+        "n": 57507,
+        "positive": 1684,
+        "tn": 55753,
+        "fp": 70,
+        "fn": 2,
+        "tp": 1682,
+        "precision": 0.9600456621004566,
+        "recall": 0.998812351543943,
+        "f1": 0.9790454016298021,
+        "roc_auc": 0.9989408540729109,
+        "ap": 0.9940243553427058
+      }
+    }
+  }
+}

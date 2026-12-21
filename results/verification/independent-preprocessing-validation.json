@@ -1,0 +1,42 @@
+{
+  "n_total": 575061,
+  "max_len": 50,
+  "seed": 42,
+  "split_source": "archived explicit manifest",
+  "input_sha256": {
+    "anomaly_label.csv": "1c711ed6c8848fc3243fb4d092f172f31d128c8a6ec7f26ebba72ab931885ed8",
+    "HDFS.log_templates.csv": "92e5200c9ddd9c38730d1a983c957e2a36b34cf8bd9434a6eba46932b1c3b1d4",
+    "Event_traces.csv": "68cd80eac007b28f5ca10d8acceb104d61067e74e1c4eef2c6c6015b2d769d3c"
+  },
+  "n_truncated": 55,
+  "n_unknown": 0,
+  "total_event_occurrences": 11175629,
+  "vocab_size": 31,
+  "split_counts": {
+    "train": {
+      "n": 460048,
+      "anomaly": 13470
+    },
+    "val": {
+      "n": 57506,
+      "anomaly": 1684
+    },
+    "test": {
+      "n": 57507,
+      "anomaly": 1684
+    }
+  },
+  "archived_array_comparison": {
+    "X_train.npy": true,
+    "y_train.npy": true,
+    "len_train.npy": true,
+    "X_val.npy": true,
+    "y_val.npy": true,
+    "len_val.npy": true,
+    "X_test.npy": true,
+    "y_test.npy": true,
+    "len_test.npy": true,
+    "vocab.json": true,
+    "splits.json": true
+  }
+}

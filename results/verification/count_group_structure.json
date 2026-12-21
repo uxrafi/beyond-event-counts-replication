@@ -1,0 +1,20 @@
+{
+  "scope": "descriptive archived retained-count group structure; no neural outputs",
+  "traces": 57507,
+  "positive": 1684,
+  "groups": 253,
+  "anomaly_containing": 135,
+  "normal_only": 118,
+  "mixed": 0,
+  "size_quantiles": {
+    "0": 1.0,
+    "0.25": 1.0,
+    "0.5": 2.0,
+    "0.75": 13.0,
+    "0.9": 97.60000000000002,
+    "0.95": 362.79999999999757,
+    "0.99": 2023.5999999999988,
+    "1": 30005.0
+  },
+  "largest_group_fraction": 0.5217625680351957
+}

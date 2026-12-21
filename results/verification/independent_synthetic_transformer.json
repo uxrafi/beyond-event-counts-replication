@@ -1,0 +1,3056 @@
+{
+  "scope": "synthetic one-request precedence pilot; descriptive repeated-seed evaluation on fixed held-out templates, not real telemetry",
+  "protocol": {
+    "d_model": 32,
+    "nhead": 4,
+    "num_layers": 2,
+    "dim_feedforward": 64,
+    "dropout": 0.1,
+    "max_len": 50,
+    "pad_id": 0,
+    "padded_width": 20,
+    "batch_size": 256,
+    "epochs": 20,
+    "learning_rate": 0.001,
+    "weight_decay": 0.01,
+    "cpu_threads": 3,
+    "checkpoint_selection": "max validation AP; earliest epoch on ties",
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "versions": {
+    "torch": "2.16.0+cpu",
+    "numpy": "2.3.5",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0"
+  },
+  "input_sha256": {
+    "test_ground_truth.jsonl": "a6abef765f97831fbe192e18de475eff773c1a10785270b87417dfdece7af477",
+    "test_inputs.jsonl": "20c2ae4374b6c36f73cb5a868c244a325ffc98bb9f65d2de961010421944ec8c",
+    "test_labels.jsonl": "4cf12148842797ebeb0d230ae12f8d3b7201231a7a074ab9e29b137cf6649467",
+    "train_ground_truth.jsonl": "5b94937b6642184cb3f1cd46d1797468592adef7a772803340b1c02e3d6dc124",
+    "train_inputs.jsonl": "8fb838da3185d3c2471c7396b9c48de0add1f73c298704457d24bb8f569dde53",
+    "train_labels.jsonl": "1eb4c8cd4401e681ec36eb17c2fd4e0dc25f3c3d938d7c791c163c534fed613e",
+    "val_ground_truth.jsonl": "fb1a3ba3e8d49dd1cbee4deda3c6354c38471e26dfffd420c2abc281d079b75e",
+    "val_inputs.jsonl": "5c3a5629295569393beabcb840448a815f4505f5ec111107b9f8c3a4e91c1308",
+    "val_labels.jsonl": "0d15e3db6f1703159f5359c804e785be363c421f853e25218b343e58bb577a73"
+  },
+  "training_vocab": {
+    "APPROVAL": 1,
+    "AUDIT_NOTE": 2,
+    "A_COVERAGE_FULL": 3,
+    "A_COVERAGE_PARTIAL": 4,
+    "CACHE_LOOKUP": 5,
+    "CHECK": 6,
+    "CLOSE": 7,
+    "DIAGNOSTIC": 8,
+    "EXECUTION": 9,
+    "E_COVERAGE_FULL": 10,
+    "E_COVERAGE_PARTIAL": 11,
+    "FETCH": 12,
+    "LOAD_CONTEXT": 13,
+    "LOOKUP": 14,
+    "NOTIFY": 15,
+    "PLAN": 16,
+    "RECORD": 17,
+    "REQUEST": 18,
+    "RETRY_READ": 19,
+    "STATUS_UPDATE": 20,
+    "TRACE_NOTE": 21,
+    "VALIDATE": 22
+  },
+  "split_counts": {
+    "train_views": 11520,
+    "validation_views": 3840,
+    "test_views": 3840
+  },
+  "per_seed": [
+    {
+      "seed": 42,
+      "selected_epoch": 7,
+      "validation_ap": 0.981049634542194,
+      "thresholds": {
+        "low": 0.4,
+        "high": 0.4,
+        "validation": {
+          "n": 3840,
+          "positive": 1920,
+          "negative": 1920,
+          "tp": 1920,
+          "fp": 384,
+          "missed_violations_including_unresolved": 0,
+          "compliant_not_detected_including_unresolved": 1536,
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1": 0.9090909090909091,
+          "false_positive_rate": 0.2,
+          "unresolved": 0,
+          "unresolved_rate": 0.0,
+          "average_precision": null
+        }
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_bce": 0.6968612922562494,
+          "validation_ap": 0.6440304835471135
+        },
+        {
+          "epoch": 2,
+          "train_bce": 0.6808844261699253,
+          "validation_ap": 0.7899745618682786
+        },
+        {
+          "epoch": 3,
+          "train_bce": 0.5369928664631314,
+          "validation_ap": 0.973078419799927
+        },
+        {
+          "epoch": 4,
+          "train_bce": 0.35106627874904206,
+          "validation_ap": 0.9799521869708154
+        },
+        {
+          "epoch": 5,
+          "train_bce": 0.2649988118145201,
+          "validation_ap": 0.9792289835794001
+        },
+        {
+          "epoch": 6,
+          "train_bce": 0.220709627866745,
+          "validation_ap": 0.979856029340379
+        },
+        {
+          "epoch": 7,
+          "train_bce": 0.21435983412795598,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 8,
+          "train_bce": 0.1926103244225184,
+          "validation_ap": 0.9810393857307845
+        },
+        {
+          "epoch": 9,
+          "train_bce": 0.18249855173958673,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 10,
+          "train_bce": 0.17030449592404895,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 11,
+          "train_bce": 0.16951636407110426,
+          "validation_ap": 0.9809535638512699
+        },
+        {
+          "epoch": 12,
+          "train_bce": 0.163845737112893,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 13,
+          "train_bce": 0.15841810504595438,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 14,
+          "train_bce": 0.15981094820631875,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 15,
+          "train_bce": 0.15432118872801462,
+          "validation_ap": 0.9810496345421938
+        },
+        {
+          "epoch": 16,
+          "train_bce": 0.15077397442526289,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 17,
+          "train_bce": 0.15427165312899482,
+          "validation_ap": 0.9810494098715611
+        },
+        {
+          "epoch": 18,
+          "train_bce": 0.14889039513137606,
+          "validation_ap": 0.9810496345421938
+        },
+        {
+          "epoch": 19,
+          "train_bce": 0.15125159091419643,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 20,
+          "train_bce": 0.14920608864890206,
+          "validation_ap": 0.981049634542194
+        }
+      ],
+      "checkpoint_sha256": "59f2e8bb2bc807db94ed62807981db307833136b2e7d53766ba795c2417f7283",
+      "validation_score_sha256": "68ef567818a761f1dacdd6aff425d70c575e89b461ec9c4a79c4267c559643e2",
+      "test_score_sha256": "f1a73369023cee8180d6c70b4a5eee06e3926683f974e741815d684065fc72db",
+      "test": {
+        "all": {
+          "learned": {
+            "n": 3840,
+            "positive": 1920,
+            "negative": 1920,
+            "tp": 1920,
+            "fp": 385,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 1535,
+            "precision": 0.8329718004338394,
+            "recall": 1.0,
+            "f1": 0.9088757396449704,
+            "false_positive_rate": 0.20052083333333334,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 0.9810300084788504
+          },
+          "learned_outcomes": {
+            "not_flagged": 1535,
+            "suspected_violation": 2305
+          },
+          "checker": {
+            "n": 3840,
+            "positive": 1920,
+            "negative": 1920,
+            "tp": 768,
+            "fp": 0,
+            "missed_violations_including_unresolved": 1152,
+            "compliant_not_detected_including_unresolved": 1920,
+            "precision": 1.0,
+            "recall": 0.4,
+            "f1": 0.5714285714285714,
+            "false_positive_rate": 0.0,
+            "unresolved": 2304,
+            "unresolved_rate": 0.6,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "insufficient_evidence": 2304,
+            "confirmed_violation": 768,
+            "verified_compliance": 768
+          },
+          "checker_insufficient_evidence": {
+            "n": 2304,
+            "positive": 1152,
+            "negative": 1152,
+            "tp": 1152,
+            "fp": 385,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 767,
+            "precision": 0.7495120364346128,
+            "recall": 1.0,
+            "f1": 0.8568240981777613,
+            "false_positive_rate": 0.3342013888888889,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 0.9487040054523698
+          },
+          "paired": {
+            "pairs": 1920,
+            "ties": 384,
+            "pair_ranking_accuracy": 0.9,
+            "both_correct_at_frozen_thresholds": 0.7994791666666666
+          }
+        },
+        "complete": {
+          "learned": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "learned_outcomes": {
+            "suspected_violation": 384,
+            "not_flagged": 384
+          },
+          "checker": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "confirmed_violation": 384,
+            "verified_compliance": 384
+          },
+          "checker_insufficient_evidence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "tp": 0,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "false_positive_rate": null,
+            "unresolved": 0,
+            "unresolved_rate": null,
+            "average_precision": null
+          },
+          "paired": {
+            "pairs": 384,
+            "ties": 0,
+            "pair_ranking_accuracy": 1.0,
+            "both_correct_at_frozen_thresholds": 1.0
+          }
+        },
+        "hide_approval": {
+          "learned": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 1,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 383,
+            "precision": 0.9974025974025974,
+            "recall": 1.0,
+            "f1": 0.9986996098829649,
+            "false_positive_rate": 0.0026041666666666665,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "learned_outcomes": {
+            "not_flagged": 383,
+            "suspected_violation": 385
+          },
+          "checker": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 0,
+            "fp": 0,
+            "missed_violations_including_unresolved": 384,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 768,
+            "unresolved_rate": 1.0,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "insufficient_evidence": 768
+          },
+          "checker_insufficient_evidence": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 1,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 383,
+            "precision": 0.9974025974025974,
+            "recall": 1.0,
+            "f1": 0.9986996098829649,
+            "false_positive_rate": 0.0026041666666666665,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "paired": {
+            "pairs": 384,
+            "ties": 0,
+            "pair_ranking_accuracy": 1.0,
+            "both_correct_at_frozen_thresholds": 0.9973958333333334
+          }
+        },
+        "hide_execution": {
+          "learned": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "learned_outcomes": {
+            "not_flagged": 384,
+            "suspected_violation": 384
+          },
+          "checker": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 0,
+            "fp": 0,
+            "missed_violations_including_unresolved": 384,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 768,
+            "unresolved_rate": 1.0,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "insufficient_evidence": 768
+          },
+          "checker_insufficient_evidence": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "paired": {
+            "pairs": 384,
+            "ties": 0,
+            "pair_ranking_accuracy": 1.0,
+            "both_correct_at_frozen_thresholds": 1.0
+          }
+        },
+        "hide_both": {
+          "learned": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 384,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 0,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "false_positive_rate": 1.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 0.5
+          },
+          "learned_outcomes": {
+            "suspected_violation": 768
+          },
+          "checker": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 0,
+            "fp": 0,
+            "missed_violations_including_unresolved": 384,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 768,
+            "unresolved_rate": 1.0,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "insufficient_evidence": 768
+          },
+          "checker_insufficient_evidence": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 384,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 0,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "false_positive_rate": 1.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 0.5
+          },
+          "paired": {
+            "pairs": 384,
+            "ties": 384,
+            "pair_ranking_accuracy": 0.5,
+            "both_correct_at_frozen_thresholds": 0.0
+          }
+        },
+        "hide_context": {
+          "learned": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "learned_outcomes": {
+            "suspected_violation": 384,
+            "not_flagged": 384
+          },
+          "checker": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "confirmed_violation": 384,
+            "verified_compliance": 384
+          },
+          "checker_insufficient_evidence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "tp": 0,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "false_positive_rate": null,
+            "unresolved": 0,
+            "unresolved_rate": null,
+            "average_precision": null
+          },
+          "paired": {
+            "pairs": 384,
+            "ties": 0,
+            "pair_ranking_accuracy": 1.0,
+            "both_correct_at_frozen_thresholds": 1.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 43,
+      "selected_epoch": 14,
+      "validation_ap": 0.981049634542194,
+      "thresholds": {
+        "low": 0.35000000000000003,
+        "high": 0.35000000000000003,
+        "validation": {
+          "n": 3840,
+          "positive": 1920,
+          "negative": 1920,
+          "tp": 1920,
+          "fp": 384,
+          "missed_violations_including_unresolved": 0,
+          "compliant_not_detected_including_unresolved": 1536,
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1": 0.9090909090909091,
+          "false_positive_rate": 0.2,
+          "unresolved": 0,
+          "unresolved_rate": 0.0,
+          "average_precision": null
+        }
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_bce": 0.6897661023669772,
+          "validation_ap": 0.7663837543841829
+        },
+        {
+          "epoch": 2,
+          "train_bce": 0.6205282304022047,
+          "validation_ap": 0.9192163148006505
+        },
+        {
+          "epoch": 3,
+          "train_bce": 0.4736880772643619,
+          "validation_ap": 0.9595318023176388
+        },
+        {
+          "epoch": 4,
+          "train_bce": 0.3726519505182902,
+          "validation_ap": 0.9698393444585698
+        },
+        {
+          "epoch": 5,
+          "train_bce": 0.30654901034302184,
+          "validation_ap": 0.9732893227979269
+        },
+        {
+          "epoch": 6,
+          "train_bce": 0.2671689596441057,
+          "validation_ap": 0.9759445585809737
+        },
+        {
+          "epoch": 7,
+          "train_bce": 0.23869065410561033,
+          "validation_ap": 0.9774511040639249
+        },
+        {
+          "epoch": 8,
+          "train_bce": 0.2192304084698359,
+          "validation_ap": 0.9785094356456329
+        },
+        {
+          "epoch": 9,
+          "train_bce": 0.19664696090751224,
+          "validation_ap": 0.9785208140489544
+        },
+        {
+          "epoch": 10,
+          "train_bce": 0.19278741048441994,
+          "validation_ap": 0.9802903812040668
+        },
+        {
+          "epoch": 11,
+          "train_bce": 0.181211856007576,
+          "validation_ap": 0.9804698550981182
+        },
+        {
+          "epoch": 12,
+          "train_bce": 0.1744844055838055,
+          "validation_ap": 0.9807869957531314
+        },
+        {
+          "epoch": 13,
+          "train_bce": 0.17065586149692535,
+          "validation_ap": 0.9810489574754293
+        },
+        {
+          "epoch": 14,
+          "train_bce": 0.16508626921309366,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 15,
+          "train_bce": 0.16376841697427963,
+          "validation_ap": 0.9810496345421938
+        },
+        {
+          "epoch": 16,
+          "train_bce": 0.1612149755160014,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 17,
+          "train_bce": 0.1573907925022973,
+          "validation_ap": 0.9810492190939163
+        },
+        {
+          "epoch": 18,
+          "train_bce": 0.15801791763967937,
+          "validation_ap": 0.9810496345421937
+        },
+        {
+          "epoch": 19,
+          "train_bce": 0.15580302344428168,
+          "validation_ap": 0.9810494131685704
+        },
+        {
+          "epoch": 20,
+          "train_bce": 0.1572878344191445,
+          "validation_ap": 0.9810496345421937
+        }
+      ],
+      "checkpoint_sha256": "8d2dbd2146ca33037dcf7414350493affa249d93ed6f6eba16095b8e76b1bab3",
+      "validation_score_sha256": "649c8493ae1333ce7f9bfb4e01ea6cfebff9f1abbf72d65e6c09139b6ea953d7",
+      "test_score_sha256": "efd304bb40aabc1a7052447caf55fd9529d85316824b7a49c781749bb4317d2e",
+      "test": {
+        "all": {
+          "learned": {
+            "n": 3840,
+            "positive": 1920,
+            "negative": 1920,
+            "tp": 1918,
+            "fp": 384,
+            "missed_violations_including_unresolved": 2,
+            "compliant_not_detected_including_unresolved": 1536,
+            "precision": 0.8331885317115552,
+            "recall": 0.9989583333333333,
+            "f1": 0.9085741354808148,
+            "false_positive_rate": 0.2,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 0.9806353385574224
+          },
+          "learned_outcomes": {
+            "not_flagged": 1538,
+            "suspected_violation": 2302
+          },
+          "checker": {
+            "n": 3840,
+            "positive": 1920,
+            "negative": 1920,
+            "tp": 768,
+            "fp": 0,
+            "missed_violations_including_unresolved": 1152,
+            "compliant_not_detected_including_unresolved": 1920,
+            "precision": 1.0,
+            "recall": 0.4,
+            "f1": 0.5714285714285714,
+            "false_positive_rate": 0.0,
+            "unresolved": 2304,
+            "unresolved_rate": 0.6,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "insufficient_evidence": 2304,
+            "confirmed_violation": 768,
+            "verified_compliance": 768
+          },
+          "checker_insufficient_evidence": {
+            "n": 2304,
+            "positive": 1152,
+            "negative": 1152,
+            "tp": 1150,
+            "fp": 384,
+            "missed_violations_including_unresolved": 2,
+            "compliant_not_detected_including_unresolved": 768,
+            "precision": 0.7496740547588006,
+            "recall": 0.9982638888888888,
+            "f1": 0.8562918838421445,
+            "false_positive_rate": 0.3333333333333333,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 0.9476214260468369
+          },
+          "paired": {
+            "pairs": 1920,
+            "ties": 384,
+            "pair_ranking_accuracy": 0.9,
+            "both_correct_at_frozen_thresholds": 0.7989583333333333
+          }
+        },
+        "complete": {
+          "learned": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "learned_outcomes": {
+            "suspected_violation": 384,
+            "not_flagged": 384
+          },
+          "checker": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "confirmed_violation": 384,
+            "verified_compliance": 384
+          },
+          "checker_insufficient_evidence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "tp": 0,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "false_positive_rate": null,
+            "unresolved": 0,
+            "unresolved_rate": null,
+            "average_precision": null
+          },
+          "paired": {
+            "pairs": 384,
+            "ties": 0,
+            "pair_ranking_accuracy": 1.0,
+            "both_correct_at_frozen_thresholds": 1.0
+          }
+        },
+        "hide_approval": {
+          "learned": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "learned_outcomes": {
+            "not_flagged": 384,
+            "suspected_violation": 384
+          },
+          "checker": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 0,
+            "fp": 0,
+            "missed_violations_including_unresolved": 384,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 768,
+            "unresolved_rate": 1.0,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "insufficient_evidence": 768
+          },
+          "checker_insufficient_evidence": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "paired": {
+            "pairs": 384,
+            "ties": 0,
+            "pair_ranking_accuracy": 1.0,
+            "both_correct_at_frozen_thresholds": 1.0
+          }
+        },
+        "hide_execution": {
+          "learned": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 382,
+            "fp": 0,
+            "missed_violations_including_unresolved": 2,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 0.9947916666666666,
+            "f1": 0.9973890339425587,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "learned_outcomes": {
+            "not_flagged": 386,
+            "suspected_violation": 382
+          },
+          "checker": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 0,
+            "fp": 0,
+            "missed_violations_including_unresolved": 384,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 768,
+            "unresolved_rate": 1.0,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "insufficient_evidence": 768
+          },
+          "checker_insufficient_evidence": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 382,
+            "fp": 0,
+            "missed_violations_including_unresolved": 2,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 0.9947916666666666,
+            "f1": 0.9973890339425587,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "paired": {
+            "pairs": 384,
+            "ties": 0,
+            "pair_ranking_accuracy": 1.0,
+            "both_correct_at_frozen_thresholds": 0.9947916666666666
+          }
+        },
+        "hide_both": {
+          "learned": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 384,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 0,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "false_positive_rate": 1.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 0.5
+          },
+          "learned_outcomes": {
+            "suspected_violation": 768
+          },
+          "checker": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 0,
+            "fp": 0,
+            "missed_violations_including_unresolved": 384,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 768,
+            "unresolved_rate": 1.0,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "insufficient_evidence": 768
+          },
+          "checker_insufficient_evidence": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 384,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 0,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "false_positive_rate": 1.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 0.5
+          },
+          "paired": {
+            "pairs": 384,
+            "ties": 384,
+            "pair_ranking_accuracy": 0.5,
+            "both_correct_at_frozen_thresholds": 0.0
+          }
+        },
+        "hide_context": {
+          "learned": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "learned_outcomes": {
+            "suspected_violation": 384,
+            "not_flagged": 384
+          },
+          "checker": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "confirmed_violation": 384,
+            "verified_compliance": 384
+          },
+          "checker_insufficient_evidence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "tp": 0,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "false_positive_rate": null,
+            "unresolved": 0,
+            "unresolved_rate": null,
+            "average_precision": null
+          },
+          "paired": {
+            "pairs": 384,
+            "ties": 0,
+            "pair_ranking_accuracy": 1.0,
+            "both_correct_at_frozen_thresholds": 1.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 44,
+      "selected_epoch": 11,
+      "validation_ap": 0.981049634542194,
+      "thresholds": {
+        "low": 0.35000000000000003,
+        "high": 0.35000000000000003,
+        "validation": {
+          "n": 3840,
+          "positive": 1920,
+          "negative": 1920,
+          "tp": 1920,
+          "fp": 384,
+          "missed_violations_including_unresolved": 0,
+          "compliant_not_detected_including_unresolved": 1536,
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1": 0.9090909090909091,
+          "false_positive_rate": 0.2,
+          "unresolved": 0,
+          "unresolved_rate": 0.0,
+          "average_precision": null
+        }
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_bce": 0.6932187265819973,
+          "validation_ap": 0.7186036544209682
+        },
+        {
+          "epoch": 2,
+          "train_bce": 0.6776870793766445,
+          "validation_ap": 0.8469550787567532
+        },
+        {
+          "epoch": 3,
+          "train_bce": 0.49101721776856316,
+          "validation_ap": 0.975078410092742
+        },
+        {
+          "epoch": 4,
+          "train_bce": 0.3224264015754064,
+          "validation_ap": 0.9781152403327289
+        },
+        {
+          "epoch": 5,
+          "train_bce": 0.26377431684070163,
+          "validation_ap": 0.9781378140162205
+        },
+        {
+          "epoch": 6,
+          "train_bce": 0.22931064400408002,
+          "validation_ap": 0.979071230345774
+        },
+        {
+          "epoch": 7,
+          "train_bce": 0.21165156861146292,
+          "validation_ap": 0.9796784642278046
+        },
+        {
+          "epoch": 8,
+          "train_bce": 0.19356216192245485,
+          "validation_ap": 0.9807552416526286
+        },
+        {
+          "epoch": 9,
+          "train_bce": 0.18053088453080918,
+          "validation_ap": 0.9810477411906671
+        },
+        {
+          "epoch": 10,
+          "train_bce": 0.17360123693943025,
+          "validation_ap": 0.9810496345421938
+        },
+        {
+          "epoch": 11,
+          "train_bce": 0.1697434041235182,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 12,
+          "train_bce": 0.16525845842228995,
+          "validation_ap": 0.9810496345421938
+        },
+        {
+          "epoch": 13,
+          "train_bce": 0.1653515280948745,
+          "validation_ap": 0.9810496345421938
+        },
+        {
+          "epoch": 14,
+          "train_bce": 0.15715701149569616,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 15,
+          "train_bce": 0.1562203612592485,
+          "validation_ap": 0.9810494204373982
+        },
+        {
+          "epoch": 16,
+          "train_bce": 0.15660867856608496,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 17,
+          "train_bce": 0.1546946268942621,
+          "validation_ap": 0.9810496345421937
+        },
+        {
+          "epoch": 18,
+          "train_bce": 0.15189032753308615,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 19,
+          "train_bce": 0.14733843555053075,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 20,
+          "train_bce": 0.15057001262903214,
+          "validation_ap": 0.981049634542194
+        }
+      ],
+      "checkpoint_sha256": "448a2273d79029f7be754e5ac2f44138a3535f61f203693e1a9412f3406d8ff7",
+      "validation_score_sha256": "c327f2c294359a9572cde1ef051e1227fb10ef72c337917f776376d5e29014d2",
+      "test_score_sha256": "716dbc5552c5301cb0640a088611fd0afe9ff1600f348ecd2dfea7147b33bce1",
+      "test": {
+        "all": {
+          "learned": {
+            "n": 3840,
+            "positive": 1920,
+            "negative": 1920,
+            "tp": 1920,
+            "fp": 384,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 1536,
+            "precision": 0.8333333333333334,
+            "recall": 1.0,
+            "f1": 0.9090909090909091,
+            "false_positive_rate": 0.2,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 0.9810496345421938
+          },
+          "learned_outcomes": {
+            "not_flagged": 1536,
+            "suspected_violation": 2304
+          },
+          "checker": {
+            "n": 3840,
+            "positive": 1920,
+            "negative": 1920,
+            "tp": 768,
+            "fp": 0,
+            "missed_violations_including_unresolved": 1152,
+            "compliant_not_detected_including_unresolved": 1920,
+            "precision": 1.0,
+            "recall": 0.4,
+            "f1": 0.5714285714285714,
+            "false_positive_rate": 0.0,
+            "unresolved": 2304,
+            "unresolved_rate": 0.6,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "insufficient_evidence": 2304,
+            "confirmed_violation": 768,
+            "verified_compliance": 768
+          },
+          "checker_insufficient_evidence": {
+            "n": 2304,
+            "positive": 1152,
+            "negative": 1152,
+            "tp": 1152,
+            "fp": 384,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 768,
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1": 0.8571428571428571,
+            "false_positive_rate": 0.3333333333333333,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 0.9487494271246952
+          },
+          "paired": {
+            "pairs": 1920,
+            "ties": 384,
+            "pair_ranking_accuracy": 0.9,
+            "both_correct_at_frozen_thresholds": 0.8
+          }
+        },
+        "complete": {
+          "learned": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "learned_outcomes": {
+            "suspected_violation": 384,
+            "not_flagged": 384
+          },
+          "checker": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "confirmed_violation": 384,
+            "verified_compliance": 384
+          },
+          "checker_insufficient_evidence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "tp": 0,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "false_positive_rate": null,
+            "unresolved": 0,
+            "unresolved_rate": null,
+            "average_precision": null
+          },
+          "paired": {
+            "pairs": 384,
+            "ties": 0,
+            "pair_ranking_accuracy": 1.0,
+            "both_correct_at_frozen_thresholds": 1.0
+          }
+        },
+        "hide_approval": {
+          "learned": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "learned_outcomes": {
+            "not_flagged": 384,
+            "suspected_violation": 384
+          },
+          "checker": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 0,
+            "fp": 0,
+            "missed_violations_including_unresolved": 384,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 768,
+            "unresolved_rate": 1.0,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "insufficient_evidence": 768
+          },
+          "checker_insufficient_evidence": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "paired": {
+            "pairs": 384,
+            "ties": 0,
+            "pair_ranking_accuracy": 1.0,
+            "both_correct_at_frozen_thresholds": 1.0
+          }
+        },
+        "hide_execution": {
+          "learned": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "learned_outcomes": {
+            "not_flagged": 384,
+            "suspected_violation": 384
+          },
+          "checker": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 0,
+            "fp": 0,
+            "missed_violations_including_unresolved": 384,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 768,
+            "unresolved_rate": 1.0,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "insufficient_evidence": 768
+          },
+          "checker_insufficient_evidence": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "paired": {
+            "pairs": 384,
+            "ties": 0,
+            "pair_ranking_accuracy": 1.0,
+            "both_correct_at_frozen_thresholds": 1.0
+          }
+        },
+        "hide_both": {
+          "learned": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 384,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 0,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "false_positive_rate": 1.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 0.5
+          },
+          "learned_outcomes": {
+            "suspected_violation": 768
+          },
+          "checker": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 0,
+            "fp": 0,
+            "missed_violations_including_unresolved": 384,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 768,
+            "unresolved_rate": 1.0,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "insufficient_evidence": 768
+          },
+          "checker_insufficient_evidence": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 384,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 0,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "false_positive_rate": 1.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 0.5
+          },
+          "paired": {
+            "pairs": 384,
+            "ties": 384,
+            "pair_ranking_accuracy": 0.5,
+            "both_correct_at_frozen_thresholds": 0.0
+          }
+        },
+        "hide_context": {
+          "learned": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "learned_outcomes": {
+            "suspected_violation": 384,
+            "not_flagged": 384
+          },
+          "checker": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "confirmed_violation": 384,
+            "verified_compliance": 384
+          },
+          "checker_insufficient_evidence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "tp": 0,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "false_positive_rate": null,
+            "unresolved": 0,
+            "unresolved_rate": null,
+            "average_precision": null
+          },
+          "paired": {
+            "pairs": 384,
+            "ties": 0,
+            "pair_ranking_accuracy": 1.0,
+            "both_correct_at_frozen_thresholds": 1.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 45,
+      "selected_epoch": 9,
+      "validation_ap": 0.981049634542194,
+      "thresholds": {
+        "low": 0.35000000000000003,
+        "high": 0.35000000000000003,
+        "validation": {
+          "n": 3840,
+          "positive": 1920,
+          "negative": 1920,
+          "tp": 1920,
+          "fp": 384,
+          "missed_violations_including_unresolved": 0,
+          "compliant_not_detected_including_unresolved": 1536,
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1": 0.9090909090909091,
+          "false_positive_rate": 0.2,
+          "unresolved": 0,
+          "unresolved_rate": 0.0,
+          "average_precision": null
+        }
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_bce": 0.6935982810126411,
+          "validation_ap": 0.6486937048300945
+        },
+        {
+          "epoch": 2,
+          "train_bce": 0.6773731311162313,
+          "validation_ap": 0.7927354128681896
+        },
+        {
+          "epoch": 3,
+          "train_bce": 0.543175686068005,
+          "validation_ap": 0.9578917965767059
+        },
+        {
+          "epoch": 4,
+          "train_bce": 0.3684082825978597,
+          "validation_ap": 0.9765231394057051
+        },
+        {
+          "epoch": 5,
+          "train_bce": 0.27434309555424585,
+          "validation_ap": 0.9790653250716984
+        },
+        {
+          "epoch": 6,
+          "train_bce": 0.22494421237044865,
+          "validation_ap": 0.9805696414747734
+        },
+        {
+          "epoch": 7,
+          "train_bce": 0.2089201596048143,
+          "validation_ap": 0.979955753561191
+        },
+        {
+          "epoch": 8,
+          "train_bce": 0.19117977486716375,
+          "validation_ap": 0.9810494462438087
+        },
+        {
+          "epoch": 9,
+          "train_bce": 0.1808931956688563,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 10,
+          "train_bce": 0.17432657645808325,
+          "validation_ap": 0.9810496345421938
+        },
+        {
+          "epoch": 11,
+          "train_bce": 0.16661663634909524,
+          "validation_ap": 0.9810496345421938
+        },
+        {
+          "epoch": 12,
+          "train_bce": 0.1632677889532513,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 13,
+          "train_bce": 0.15813092092672984,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 14,
+          "train_bce": 0.15387251493003634,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 15,
+          "train_bce": 0.15304944697353576,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 16,
+          "train_bce": 0.15060503217909071,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 17,
+          "train_bce": 0.1519437034924825,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 18,
+          "train_bce": 0.14985618392626446,
+          "validation_ap": 0.9810496345421938
+        },
+        {
+          "epoch": 19,
+          "train_bce": 0.14584891663657296,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 20,
+          "train_bce": 0.14536446200476752,
+          "validation_ap": 0.981049634542194
+        }
+      ],
+      "checkpoint_sha256": "0750ff17d2fb55a388558d977e3e6f76f23635b6d1ad1dd03e86150fe3ab2daf",
+      "validation_score_sha256": "b638e0e51dcd1401b59574471302015ca4f9e4be27207571260e7f21db6050f4",
+      "test_score_sha256": "eb62ce5d0adf0c41bee40e561701f35abdec35c984dfbf5a79431d0d0e62c5fb",
+      "test": {
+        "all": {
+          "learned": {
+            "n": 3840,
+            "positive": 1920,
+            "negative": 1920,
+            "tp": 1920,
+            "fp": 384,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 1536,
+            "precision": 0.8333333333333334,
+            "recall": 1.0,
+            "f1": 0.9090909090909091,
+            "false_positive_rate": 0.2,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 0.981049634542194
+          },
+          "learned_outcomes": {
+            "not_flagged": 1536,
+            "suspected_violation": 2304
+          },
+          "checker": {
+            "n": 3840,
+            "positive": 1920,
+            "negative": 1920,
+            "tp": 768,
+            "fp": 0,
+            "missed_violations_including_unresolved": 1152,
+            "compliant_not_detected_including_unresolved": 1920,
+            "precision": 1.0,
+            "recall": 0.4,
+            "f1": 0.5714285714285714,
+            "false_positive_rate": 0.0,
+            "unresolved": 2304,
+            "unresolved_rate": 0.6,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "insufficient_evidence": 2304,
+            "confirmed_violation": 768,
+            "verified_compliance": 768
+          },
+          "checker_insufficient_evidence": {
+            "n": 2304,
+            "positive": 1152,
+            "negative": 1152,
+            "tp": 1152,
+            "fp": 384,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 768,
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1": 0.8571428571428571,
+            "false_positive_rate": 0.3333333333333333,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 0.9487494271246951
+          },
+          "paired": {
+            "pairs": 1920,
+            "ties": 384,
+            "pair_ranking_accuracy": 0.9,
+            "both_correct_at_frozen_thresholds": 0.8
+          }
+        },
+        "complete": {
+          "learned": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "learned_outcomes": {
+            "suspected_violation": 384,
+            "not_flagged": 384
+          },
+          "checker": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "confirmed_violation": 384,
+            "verified_compliance": 384
+          },
+          "checker_insufficient_evidence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "tp": 0,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "false_positive_rate": null,
+            "unresolved": 0,
+            "unresolved_rate": null,
+            "average_precision": null
+          },
+          "paired": {
+            "pairs": 384,
+            "ties": 0,
+            "pair_ranking_accuracy": 1.0,
+            "both_correct_at_frozen_thresholds": 1.0
+          }
+        },
+        "hide_approval": {
+          "learned": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "learned_outcomes": {
+            "not_flagged": 384,
+            "suspected_violation": 384
+          },
+          "checker": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 0,
+            "fp": 0,
+            "missed_violations_including_unresolved": 384,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 768,
+            "unresolved_rate": 1.0,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "insufficient_evidence": 768
+          },
+          "checker_insufficient_evidence": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "paired": {
+            "pairs": 384,
+            "ties": 0,
+            "pair_ranking_accuracy": 1.0,
+            "both_correct_at_frozen_thresholds": 1.0
+          }
+        },
+        "hide_execution": {
+          "learned": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "learned_outcomes": {
+            "not_flagged": 384,
+            "suspected_violation": 384
+          },
+          "checker": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 0,
+            "fp": 0,
+            "missed_violations_including_unresolved": 384,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 768,
+            "unresolved_rate": 1.0,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "insufficient_evidence": 768
+          },
+          "checker_insufficient_evidence": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "paired": {
+            "pairs": 384,
+            "ties": 0,
+            "pair_ranking_accuracy": 1.0,
+            "both_correct_at_frozen_thresholds": 1.0
+          }
+        },
+        "hide_both": {
+          "learned": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 384,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 0,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "false_positive_rate": 1.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 0.5
+          },
+          "learned_outcomes": {
+            "suspected_violation": 768
+          },
+          "checker": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 0,
+            "fp": 0,
+            "missed_violations_including_unresolved": 384,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 768,
+            "unresolved_rate": 1.0,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "insufficient_evidence": 768
+          },
+          "checker_insufficient_evidence": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 384,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 0,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "false_positive_rate": 1.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 0.5
+          },
+          "paired": {
+            "pairs": 384,
+            "ties": 384,
+            "pair_ranking_accuracy": 0.5,
+            "both_correct_at_frozen_thresholds": 0.0
+          }
+        },
+        "hide_context": {
+          "learned": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "learned_outcomes": {
+            "suspected_violation": 384,
+            "not_flagged": 384
+          },
+          "checker": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "confirmed_violation": 384,
+            "verified_compliance": 384
+          },
+          "checker_insufficient_evidence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "tp": 0,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "false_positive_rate": null,
+            "unresolved": 0,
+            "unresolved_rate": null,
+            "average_precision": null
+          },
+          "paired": {
+            "pairs": 384,
+            "ties": 0,
+            "pair_ranking_accuracy": 1.0,
+            "both_correct_at_frozen_thresholds": 1.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 46,
+      "selected_epoch": 7,
+      "validation_ap": 0.981049634542194,
+      "thresholds": {
+        "low": 0.4,
+        "high": 0.4,
+        "validation": {
+          "n": 3840,
+          "positive": 1920,
+          "negative": 1920,
+          "tp": 1919,
+          "fp": 383,
+          "missed_violations_including_unresolved": 1,
+          "compliant_not_detected_including_unresolved": 1537,
+          "precision": 0.8336229365768897,
+          "recall": 0.9994791666666667,
+          "f1": 0.9090478446234013,
+          "false_positive_rate": 0.19947916666666668,
+          "unresolved": 0,
+          "unresolved_rate": 0.0,
+          "average_precision": null
+        }
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_bce": 0.6933828671773274,
+          "validation_ap": 0.6468339216263332
+        },
+        {
+          "epoch": 2,
+          "train_bce": 0.6611955046653748,
+          "validation_ap": 0.9036714265298267
+        },
+        {
+          "epoch": 3,
+          "train_bce": 0.4507725132836236,
+          "validation_ap": 0.9752592624876204
+        },
+        {
+          "epoch": 4,
+          "train_bce": 0.31445258657137554,
+          "validation_ap": 0.976854087593507
+        },
+        {
+          "epoch": 5,
+          "train_bce": 0.26097937623659767,
+          "validation_ap": 0.9791959980362013
+        },
+        {
+          "epoch": 6,
+          "train_bce": 0.22480955057673985,
+          "validation_ap": 0.9808308547239479
+        },
+        {
+          "epoch": 7,
+          "train_bce": 0.2051703453063965,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 8,
+          "train_bce": 0.1872860292593638,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 9,
+          "train_bce": 0.17919811672634547,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 10,
+          "train_bce": 0.16742197275161744,
+          "validation_ap": 0.9810496345421938
+        },
+        {
+          "epoch": 11,
+          "train_bce": 0.16629161950614718,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 12,
+          "train_bce": 0.16280635562207962,
+          "validation_ap": 0.9810496345421938
+        },
+        {
+          "epoch": 13,
+          "train_bce": 0.1600571064485444,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 14,
+          "train_bce": 0.15356441537539164,
+          "validation_ap": 0.9810496345421938
+        },
+        {
+          "epoch": 15,
+          "train_bce": 0.153413268758191,
+          "validation_ap": 0.9810496345421938
+        },
+        {
+          "epoch": 16,
+          "train_bce": 0.15388485358821022,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 17,
+          "train_bce": 0.15113901678058836,
+          "validation_ap": 0.981049634542194
+        },
+        {
+          "epoch": 18,
+          "train_bce": 0.14624288628498713,
+          "validation_ap": 0.98104925487526
+        },
+        {
+          "epoch": 19,
+          "train_bce": 0.15417696088552474,
+          "validation_ap": 0.9810496345421938
+        },
+        {
+          "epoch": 20,
+          "train_bce": 0.14629545476701525,
+          "validation_ap": 0.981049634542194
+        }
+      ],
+      "checkpoint_sha256": "1cc0b02993d77727c6a5c0bc1e8406538ddd8625802fe733e7749f399362fd6a",
+      "validation_score_sha256": "34560c7d9573bb81c5fa0a1fd696cfb8cdf25a2185fb26e51506a1334ea17783",
+      "test_score_sha256": "8295223890362cf8c880868c117652f33bbfa45bed8b72942824b5fb05ee2bf2",
+      "test": {
+        "all": {
+          "learned": {
+            "n": 3840,
+            "positive": 1920,
+            "negative": 1920,
+            "tp": 1918,
+            "fp": 382,
+            "missed_violations_including_unresolved": 2,
+            "compliant_not_detected_including_unresolved": 1538,
+            "precision": 0.8339130434782609,
+            "recall": 0.9989583333333333,
+            "f1": 0.9090047393364928,
+            "false_positive_rate": 0.19895833333333332,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 0.981049634542194
+          },
+          "learned_outcomes": {
+            "not_flagged": 1540,
+            "suspected_violation": 2300
+          },
+          "checker": {
+            "n": 3840,
+            "positive": 1920,
+            "negative": 1920,
+            "tp": 768,
+            "fp": 0,
+            "missed_violations_including_unresolved": 1152,
+            "compliant_not_detected_including_unresolved": 1920,
+            "precision": 1.0,
+            "recall": 0.4,
+            "f1": 0.5714285714285714,
+            "false_positive_rate": 0.0,
+            "unresolved": 2304,
+            "unresolved_rate": 0.6,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "insufficient_evidence": 2304,
+            "confirmed_violation": 768,
+            "verified_compliance": 768
+          },
+          "checker_insufficient_evidence": {
+            "n": 2304,
+            "positive": 1152,
+            "negative": 1152,
+            "tp": 1150,
+            "fp": 382,
+            "missed_violations_including_unresolved": 2,
+            "compliant_not_detected_including_unresolved": 770,
+            "precision": 0.7506527415143603,
+            "recall": 0.9982638888888888,
+            "f1": 0.856929955290611,
+            "false_positive_rate": 0.3315972222222222,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 0.9487494271246951
+          },
+          "paired": {
+            "pairs": 1920,
+            "ties": 384,
+            "pair_ranking_accuracy": 0.9,
+            "both_correct_at_frozen_thresholds": 0.8
+          }
+        },
+        "complete": {
+          "learned": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "learned_outcomes": {
+            "suspected_violation": 384,
+            "not_flagged": 384
+          },
+          "checker": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "confirmed_violation": 384,
+            "verified_compliance": 384
+          },
+          "checker_insufficient_evidence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "tp": 0,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "false_positive_rate": null,
+            "unresolved": 0,
+            "unresolved_rate": null,
+            "average_precision": null
+          },
+          "paired": {
+            "pairs": 384,
+            "ties": 0,
+            "pair_ranking_accuracy": 1.0,
+            "both_correct_at_frozen_thresholds": 1.0
+          }
+        },
+        "hide_approval": {
+          "learned": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "learned_outcomes": {
+            "not_flagged": 384,
+            "suspected_violation": 384
+          },
+          "checker": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 0,
+            "fp": 0,
+            "missed_violations_including_unresolved": 384,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 768,
+            "unresolved_rate": 1.0,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "insufficient_evidence": 768
+          },
+          "checker_insufficient_evidence": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "paired": {
+            "pairs": 384,
+            "ties": 0,
+            "pair_ranking_accuracy": 1.0,
+            "both_correct_at_frozen_thresholds": 1.0
+          }
+        },
+        "hide_execution": {
+          "learned": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "learned_outcomes": {
+            "not_flagged": 384,
+            "suspected_violation": 384
+          },
+          "checker": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 0,
+            "fp": 0,
+            "missed_violations_including_unresolved": 384,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 768,
+            "unresolved_rate": 1.0,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "insufficient_evidence": 768
+          },
+          "checker_insufficient_evidence": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "paired": {
+            "pairs": 384,
+            "ties": 0,
+            "pair_ranking_accuracy": 1.0,
+            "both_correct_at_frozen_thresholds": 1.0
+          }
+        },
+        "hide_both": {
+          "learned": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 382,
+            "fp": 382,
+            "missed_violations_including_unresolved": 2,
+            "compliant_not_detected_including_unresolved": 2,
+            "precision": 0.5,
+            "recall": 0.9947916666666666,
+            "f1": 0.6655052264808362,
+            "false_positive_rate": 0.9947916666666666,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 0.5
+          },
+          "learned_outcomes": {
+            "suspected_violation": 764,
+            "not_flagged": 4
+          },
+          "checker": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 0,
+            "fp": 0,
+            "missed_violations_including_unresolved": 384,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 768,
+            "unresolved_rate": 1.0,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "insufficient_evidence": 768
+          },
+          "checker_insufficient_evidence": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 382,
+            "fp": 382,
+            "missed_violations_including_unresolved": 2,
+            "compliant_not_detected_including_unresolved": 2,
+            "precision": 0.5,
+            "recall": 0.9947916666666666,
+            "f1": 0.6655052264808362,
+            "false_positive_rate": 0.9947916666666666,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 0.5
+          },
+          "paired": {
+            "pairs": 384,
+            "ties": 384,
+            "pair_ranking_accuracy": 0.5,
+            "both_correct_at_frozen_thresholds": 0.0
+          }
+        },
+        "hide_context": {
+          "learned": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": 1.0
+          },
+          "learned_outcomes": {
+            "suspected_violation": 384,
+            "not_flagged": 384
+          },
+          "checker": {
+            "n": 768,
+            "positive": 384,
+            "negative": 384,
+            "tp": 384,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 384,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "unresolved": 0,
+            "unresolved_rate": 0.0,
+            "average_precision": null
+          },
+          "checker_outcomes": {
+            "confirmed_violation": 384,
+            "verified_compliance": 384
+          },
+          "checker_insufficient_evidence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "tp": 0,
+            "fp": 0,
+            "missed_violations_including_unresolved": 0,
+            "compliant_not_detected_including_unresolved": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "false_positive_rate": null,
+            "unresolved": 0,
+            "unresolved_rate": null,
+            "average_precision": null
+          },
+          "paired": {
+            "pairs": 384,
+            "ties": 0,
+            "pair_ranking_accuracy": 1.0,
+            "both_correct_at_frozen_thresholds": 1.0
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "all": {
+      "precision": {
+        "mean": 0.8333480084580644,
+        "min": 0.8329718004338394,
+        "max": 0.8339130434782609,
+        "std_sample": 0.0003488053191927452
+      },
+      "recall": {
+        "mean": 0.9995833333333334,
+        "min": 0.9989583333333333,
+        "max": 1.0,
+        "std_sample": 0.0005705443307345764
+      },
+      "f1": {
+        "mean": 0.9089272865288193,
+        "min": 0.9085741354808148,
+        "max": 0.9090909090909091,
+        "std_sample": 0.0002161691276566649
+      },
+      "average_precision": {
+        "mean": 0.9809628501325708,
+        "min": 0.9806353385574224,
+        "max": 0.981049634542194,
+        "std_sample": 0.00018328166615357597
+      },
+      "false_positive_rate": {
+        "mean": 0.19989583333333333,
+        "min": 0.19895833333333332,
+        "max": 0.20052083333333334,
+        "std_sample": 0.0005705443307345574
+      },
+      "unresolved_rate": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "std_sample": 0.0
+      },
+      "tp": {
+        "mean": 1919.2,
+        "min": 1918.0,
+        "max": 1920.0,
+        "std_sample": 1.0954451150103324
+      },
+      "fp": {
+        "mean": 383.8,
+        "min": 382.0,
+        "max": 385.0,
+        "std_sample": 1.0954451150103321
+      },
+      "pair_ranking_accuracy": {
+        "mean": 0.9,
+        "min": 0.9,
+        "max": 0.9,
+        "std_sample": 0.0
+      },
+      "both_correct_at_frozen_thresholds": {
+        "mean": 0.7996874999999999,
+        "min": 0.7989583333333333,
+        "max": 0.8,
+        "std_sample": 0.00046584749531248555
+      },
+      "ties": {
+        "mean": 384.0,
+        "min": 384.0,
+        "max": 384.0,
+        "std_sample": 0.0
+      }
+    },
+    "complete": {
+      "precision": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "std_sample": 0.0
+      },
+      "recall": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "std_sample": 0.0
+      },
+      "f1": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "std_sample": 0.0
+      },
+      "average_precision": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "std_sample": 0.0
+      },
+      "false_positive_rate": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "std_sample": 0.0
+      },
+      "unresolved_rate": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "std_sample": 0.0
+      },
+      "tp": {
+        "mean": 384.0,
+        "min": 384.0,
+        "max": 384.0,
+        "std_sample": 0.0
+      },
+      "fp": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "std_sample": 0.0
+      },
+      "pair_ranking_accuracy": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "std_sample": 0.0
+      },
+      "both_correct_at_frozen_thresholds": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "std_sample": 0.0
+      },
+      "ties": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "std_sample": 0.0
+      }
+    },
+    "hide_approval": {
+      "precision": {
+        "mean": 0.9994805194805195,
+        "min": 0.9974025974025974,
+        "max": 1.0,
+        "std_sample": 0.0011615937545453457
+      },
+      "recall": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "std_sample": 0.0
+      },
+      "f1": {
+        "mean": 0.999739921976593,
+        "min": 0.9986996098829649,
+        "max": 1.0,
+        "std_sample": 0.000581552139791873
+      },
+      "average_precision": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "std_sample": 0.0
+      },
+      "false_positive_rate": {
+        "mean": 0.0005208333333333333,
+        "min": 0.0,
+        "max": 0.0026041666666666665,
+        "std_sample": 0.0011646187382811405
+      },
+      "unresolved_rate": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "std_sample": 0.0
+      },
+      "tp": {
+        "mean": 384.0,
+        "min": 384.0,
+        "max": 384.0,
+        "std_sample": 0.0
+      },
+      "fp": {
+        "mean": 0.2,
+        "min": 0.0,
+        "max": 1.0,
+        "std_sample": 0.44721359549995804
+      },
+      "pair_ranking_accuracy": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "std_sample": 0.0
+      },
+      "both_correct_at_frozen_thresholds": {
+        "mean": 0.9994791666666668,
+        "min": 0.9973958333333334,
+        "max": 1.0,
+        "std_sample": 0.001164618738281124
+      },
+      "ties": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "std_sample": 0.0
+      }
+    },
+    "hide_execution": {
+      "precision": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "std_sample": 0.0
+      },
+      "recall": {
+        "mean": 0.9989583333333332,
+        "min": 0.9947916666666666,
+        "max": 1.0,
+        "std_sample": 0.0023292374765622975
+      },
+      "f1": {
+        "mean": 0.9994778067885118,
+        "min": 0.9973890339425587,
+        "max": 1.0,
+        "std_sample": 0.0011676595182766583
+      },
+      "average_precision": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "std_sample": 0.0
+      },
+      "false_positive_rate": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "std_sample": 0.0
+      },
+      "unresolved_rate": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "std_sample": 0.0
+      },
+      "tp": {
+        "mean": 383.6,
+        "min": 382.0,
+        "max": 384.0,
+        "std_sample": 0.894427190999916
+      },
+      "fp": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "std_sample": 0.0
+      },
+      "pair_ranking_accuracy": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "std_sample": 0.0
+      },
+      "both_correct_at_frozen_thresholds": {
+        "mean": 0.9989583333333332,
+        "min": 0.9947916666666666,
+        "max": 1.0,
+        "std_sample": 0.0023292374765622975
+      },
+      "ties": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "std_sample": 0.0
+      }
+    },
+    "hide_both": {
+      "precision": {
+        "mean": 0.5,
+        "min": 0.5,
+        "max": 0.5,
+        "std_sample": 0.0
+      },
+      "recall": {
+        "mean": 0.9989583333333334,
+        "min": 0.9947916666666666,
+        "max": 1.0,
+        "std_sample": 0.0023292374765622975
+      },
+      "f1": {
+        "mean": 0.6664343786295006,
+        "min": 0.6655052264808362,
+        "max": 0.6666666666666666,
+        "std_sample": 0.0005194118414633615
+      },
+      "average_precision": {
+        "mean": 0.5,
+        "min": 0.5,
+        "max": 0.5,
+        "std_sample": 0.0
+      },
+      "false_positive_rate": {
+        "mean": 0.9989583333333334,
+        "min": 0.9947916666666666,
+        "max": 1.0,
+        "std_sample": 0.0023292374765622975
+      },
+      "unresolved_rate": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "std_sample": 0.0
+      },
+      "tp": {
+        "mean": 383.6,
+        "min": 382.0,
+        "max": 384.0,
+        "std_sample": 0.8944271909999159
+      },
+      "fp": {
+        "mean": 383.6,
+        "min": 382.0,
+        "max": 384.0,
+        "std_sample": 0.8944271909999159
+      },
+      "pair_ranking_accuracy": {
+        "mean": 0.5,
+        "min": 0.5,
+        "max": 0.5,
+        "std_sample": 0.0
+      },
+      "both_correct_at_frozen_thresholds": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "std_sample": 0.0
+      },
+      "ties": {
+        "mean": 384.0,
+        "min": 384.0,
+        "max": 384.0,
+        "std_sample": 0.0
+      }
+    },
+    "hide_context": {
+      "precision": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "std_sample": 0.0
+      },
+      "recall": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "std_sample": 0.0
+      },
+      "f1": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "std_sample": 0.0
+      },
+      "average_precision": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "std_sample": 0.0
+      },
+      "false_positive_rate": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "std_sample": 0.0
+      },
+      "unresolved_rate": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "std_sample": 0.0
+      },
+      "tp": {
+        "mean": 384.0,
+        "min": 384.0,
+        "max": 384.0,
+        "std_sample": 0.0
+      },
+      "fp": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "std_sample": 0.0
+      },
+      "pair_ranking_accuracy": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "std_sample": 0.0
+      },
+      "both_correct_at_frozen_thresholds": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "std_sample": 0.0
+      },
+      "ties": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "std_sample": 0.0
+      }
+    },
+    "checker_insufficient_evidence_ap": {
+      "mean": 0.9485147425746584,
+      "min": 0.9476214260468369,
+      "max": 0.9487494271246952,
+      "std_sample": 0.0004997662878377739
+    }
+  }
+}
